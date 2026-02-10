@@ -1,5 +1,5 @@
 module.exports = grammar({
-  name: "ferret-manifest",
+  name: "ferret_manifest",
 
   extras: ($) => [/\s/, $.comment],
 
